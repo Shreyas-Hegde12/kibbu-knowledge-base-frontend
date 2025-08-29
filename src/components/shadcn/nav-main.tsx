@@ -6,7 +6,7 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
-} from "@/components/shadcn/ui/sidebar"
+} from "./ui/sidebar"
 
 export function NavMain({
   items,

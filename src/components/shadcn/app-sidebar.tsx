@@ -8,6 +8,7 @@ import {
   Command,
   Home,
   Inbox,
+  KanbanSquare,
   MessageCircleQuestion,
   Search,
   Settings2,
@@ -15,17 +16,17 @@ import {
   Trash2,
 } from "lucide-react"
 
-import { NavFavorites } from "@/components/shadcn/nav-favorites"
-import { NavMain } from "@/components/shadcn/nav-main"
-import { NavSecondary } from "@/components/shadcn/nav-secondary"
-import { NavWorkspaces } from "@/components/shadcn/nav-workspaces"
-import { TeamSwitcher } from "@/components/shadcn/team-switcher"
+import { NavFavorites } from "./nav-favorites"
+import { NavMain } from "./nav-main"
+import { NavSecondary } from "./nav-secondary"
+import { NavKBs } from "./nav-kbs"
+import { TeamSwitcher } from "./team-switcher"
 import {
   Sidebar,
   SidebarContent,
   SidebarHeader,
   SidebarRail,
-} from "@/components/shadcn/ui/sidebar"
+} from "./ui/sidebar"
 
 // This is sample data.
 const data = {
@@ -149,7 +150,7 @@ const data = {
       emoji: "✅",
     },
   ],
-  workspaces: [
+  kbs: [
     {
       name: "Personal Life Management",
       emoji: "🏠",
@@ -262,12 +263,12 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   return (
     <Sidebar className="border-r-0 absolute" {...props}>
       <SidebarHeader>
-        <TeamSwitcher teams={data.teams} />
+        {/* <TeamSwitcher teams={data.teams} /> */}
         <NavMain items={data.navMain} />
       </SidebarHeader>
       <SidebarContent>
-        <NavFavorites favorites={data.favorites} />
-        <NavWorkspaces workspaces={data.workspaces} />
+        {/* <NavFavorites favorites={data.favorites} /> */}
+        <NavKBs kbs={data.kbs} />
         <NavSecondary items={data.navSecondary} className="mt-auto" />
       </SidebarContent>
       <SidebarRail />

@@ -19,12 +19,12 @@ import {
   Trash2,
 } from "lucide-react"
 
-import { Button } from "@/components/shadcn/ui/button"
+import { Button } from "./ui/button"
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from "@/components/shadcn/ui/popover"
+} from "./ui/popover"
 import {
   Sidebar,
   SidebarContent,
@@ -33,7 +33,7 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
-} from "@/components/shadcn/ui/sidebar"
+} from "./ui/sidebar"
 
 const data = [
   [
@@ -102,7 +102,7 @@ export function NavActions() {
   const [isOpen, setIsOpen] = React.useState(false)
 
   React.useEffect(() => {
-    setIsOpen(true)
+    setIsOpen(false)
   }, [])
 
   return (

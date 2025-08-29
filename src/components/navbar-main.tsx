@@ -1,5 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { AuthStatusBasedButtons } from "./supabase-ui/auth-status";
+
 export function Navbar() {
 return (
 <header className="w-full border-b py-0 px-6 flex items-center justify-between">
@@ -21,8 +23,7 @@ return (
 
 <nav className="flex items-center gap-3">
 <div className="ml-4 flex gap-3">
-<button className="bg-accent-foreground text-accent btn btn-ghost px-4 py-2 border rounded-xl cursor-pointer">Start for free</button>
-<button className="btn btn-primary px-4 py-2 border rounded-xl bg-accent cursor-pointer">Sign in</button>
+  <AuthStatusBasedButtons /> 
 </div>
 </nav>
 </header>
